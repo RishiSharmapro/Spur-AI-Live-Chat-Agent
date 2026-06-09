@@ -122,8 +122,8 @@ project-root/
 ### 1. Clone Repository
 
 ```bash
-git clone <repository-url>
-cd <repository-name>
+git clone https://github.com/RishiSharmapro/Spur-AI-Live-Chat-Agent.git
+cd Spur-AI-Live-Chat-Agent
 ```
 
 ---
@@ -342,5 +342,9 @@ Deployed using Render.
 ---
 
 ## Author
+**Rishi Sharma**
 
-Rishi Sharma
+- 🌐 [Portfolio](https://rishisharmapro.vercel.app)
+- 💼 [GitHub](https://github.com/RishiSharmapro)
+
+
